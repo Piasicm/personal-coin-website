@@ -85,6 +85,26 @@ body {
     display: block;
 }
 
+.important-links {
+    font-family: georgia, serif;
+}
+
+.footer-links a {
+    color: var(--accent);
+    text-decoration: none;
+    padding-right: 10px;
+}
+
+.footer-links a:hover {
+    color: var(--text);
+    text-decoration: underline;
+}
+
+*/END OF CSS THAT APPLIES TO ALL FILES*/
+
+
+*/CSS JUST FOR index.html*/
+
 .welcome-section h2 {
     color: var(--header);
     font-family: 'georgia', 'serif';
@@ -100,17 +120,4 @@ body {
     text-decoration: underline;
 }
 
-.important-links {
-    font-family: georgia, serif;
-}
-
-.footer-links a {
-    color: var(--accent);
-    text-decoration: none;
-    padding-right: 10px;
-}
-
-.footer-links a:hover {
-    color: var(--text);
-    text-decoration: underline;
-}
+*/END OF CSS JUST FOR index.html*/
