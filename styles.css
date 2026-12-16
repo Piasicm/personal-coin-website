@@ -4,12 +4,14 @@
     --accent: #056d9d;
     --text-secondary: #8E8E8E;
     --section-fill: #F7F7F7;
-    --border: #DADADA
+    --border: #DADADA;
+    --header: #4f4d4c;
 }
 
 
 body {
     background-color: var(--background);
+    font-family: 'system-ui', 'sans-serif';
 }
 
 .header {
@@ -36,13 +38,14 @@ body {
     position: absolute;
     display: flex;
     top: 50%;
-    left: 350px;
+    left: 380px;
     transform: translate(-50%, -50%);
     margin: 0;
-    color: var(--accent);
+    color: var(--header);
     text-wrap: nowrap;
     width: auto;
     height: auto;
+    font-family: georgia, serif;
 }
 
 #search-group {
@@ -55,6 +58,12 @@ body {
 .search-bar {
     border-color: var(--text);
     border-width: 3px;
+}
+
+#links, #sac-links {
+    display: flex;
+    gap: 22px;
+    align-items: left;
 }
 
 .header-solo-links a, .dropbtn {
@@ -77,11 +86,12 @@ body {
 }
 
 .welcome-section h2 {
-    color: rgb(100, 111, 237);
+    color: var(--header);
+    font-family: 'georgia', 'serif';
 }
 
 .welcome-section a {
-    color: #1a0dab;
+    color: var(--accent);
     text-decoration: none;
 }
 
@@ -90,9 +100,14 @@ body {
     text-decoration: underline;
 }
 
+.important-links {
+    font-family: georgia, serif;
+}
+
 .footer-links a {
     color: var(--accent);
     text-decoration: none;
+    padding-right: 10px;
 }
 
 .footer-links a:hover {
