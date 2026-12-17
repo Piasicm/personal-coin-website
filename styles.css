@@ -33,21 +33,15 @@ h1, h2, h3, h4, h5, h6 {
     height: 100px;
 }
 
-.logo-title{
-    position: relative;
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
 .title {
-    position: absolute;
-    display: flex;
-    top: 50%;
-    left: 390px;
-    transform: translate(-50%, -50%);
-    margin: 0;
     color: var(--header);
-    text-wrap: nowrap;
-    width: auto;
-    height: auto;
+    white-space: nowrap;
     font-family: georgia, serif;
 }
 
