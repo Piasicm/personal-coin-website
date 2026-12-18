@@ -60,7 +60,7 @@ h1, h2, h3, h4, h5, h6 {
 #links, #sac-links {
     display: flex;
     gap: 22px;
-    align-items: left;
+    align-items: center;
 }
 
 .header-solo-links a, .dropbtn {
