@@ -21,7 +21,7 @@ h1, h2, h3, h4, h5, h6 {
 .header {
     display: flex;
     align-items: center;           
-    justify-content: space-between; 
+    justify-content: flex-start; 
     padding: 10px 20px;            
     background-color: var(--background);
     flex: auto;
@@ -41,8 +41,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .title {
     color: var(--header);
-    white-space: nowrap;
     font-family: georgia, serif;
+    text-align: center;
 }
 
 #search-group {
